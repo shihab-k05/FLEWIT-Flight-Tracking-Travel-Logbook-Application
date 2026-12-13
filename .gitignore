@@ -1,0 +1,72 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+application/config/database.php
+application/config/*.local.php
+application/config/config.local.php
+config.inc.php
+phpmyadmin/config.inc.php
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+secrets.json
+service-account*.json
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+
+# Database exports
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+
+# Runtime files and caches
+application/cache/*
+application/logs/*
+uploads/*
+!application/cache/index.html
+!application/logs/index.html
+
+# Dependencies
+/vendor/
+/phpmyadmin/vendor/
+/node_modules/
+
+# PHP tooling
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+build/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tmp
+*.temp
+*.swp
+*.swo
